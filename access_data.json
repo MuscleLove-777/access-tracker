@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-08T17:22:52.347629+00:00",
+  "last_updated": "2026-12-09T19:35:24.456799+00:00",
   "repos": {
     "academy-index": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 47,
-      "total_clone_uniques": 24,
+      "total_clones": 25,
+      "total_clone_uniques": 16,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/academy-index",
       "daily": [
@@ -1353,14 +1353,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "access-tracker": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 135,
-      "total_clone_uniques": 62,
+      "total_clones": 136,
+      "total_clone_uniques": 63,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -2703,14 +2708,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ad-ops-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 57,
-      "total_clone_uniques": 31,
+      "total_clones": 36,
+      "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ad-ops-academy",
       "daily": [
@@ -4058,13 +4068,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "adam-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 44,
+      "total_clones": 37,
       "total_clone_uniques": 24,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/adam-academy",
@@ -5413,13 +5428,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "adrg-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 41,
+      "total_clones": 34,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/adrg-academy",
@@ -6768,14 +6788,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 44,
-      "total_clone_uniques": 22,
+      "total_clones": 26,
+      "total_clone_uniques": 17,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-academy",
       "daily": [
@@ -8123,14 +8148,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-tech-blog": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 7,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-tech-blog",
       "daily": [
@@ -9478,14 +9508,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-tools-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 35,
-      "total_clone_uniques": 18,
+      "total_clones": 16,
+      "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-tools-academy",
       "daily": [
@@ -10833,14 +10868,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ameblo-auto-uploader": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 209,
-      "total_clone_uniques": 90,
+      "total_clones": 199,
+      "total_clone_uniques": 85,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -12188,14 +12228,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "bank-loan-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 41,
-      "total_clone_uniques": 23,
+      "total_clones": 18,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/bank-loan-academy",
       "daily": [
@@ -13543,13 +13588,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "boki-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 38,
+      "total_clones": 31,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/boki-academy",
@@ -14898,14 +14948,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "booru-auto-uploader": {
       "total_views": 4,
       "total_uniques": 4,
-      "total_clones": 169,
-      "total_clone_uniques": 80,
+      "total_clones": 159,
+      "total_clone_uniques": 77,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -16253,13 +16308,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "coffee-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 42,
+      "total_clones": 35,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/coffee-academy",
@@ -17608,13 +17668,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "comm-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 23,
+      "total_clones": 16,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/comm-academy",
@@ -18963,13 +19028,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "company-setup-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 39,
+      "total_clones": 32,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/company-setup-academy",
@@ -20318,13 +20388,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "cooking-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 52,
+      "total_clones": 47,
       "total_clone_uniques": 27,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/cooking-academy",
@@ -21673,14 +21748,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "creative-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 47,
-      "total_clone_uniques": 24,
+      "total_clones": 17,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/creative-academy",
       "daily": [
@@ -23028,13 +23108,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "csv-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 36,
+      "total_clones": 29,
       "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/csv-academy",
@@ -24383,14 +24468,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "customer-analysis-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 49,
-      "total_clone_uniques": 26,
+      "total_clones": 20,
+      "total_clone_uniques": 14,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/customer-analysis-academy",
       "daily": [
@@ -25738,14 +25828,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "definexml-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 57,
-      "total_clone_uniques": 31,
+      "total_clones": 34,
+      "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/definexml-academy",
       "daily": [
@@ -27093,14 +27188,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "deviantart-auto-uploader": {
       "total_views": 7,
       "total_uniques": 7,
-      "total_clones": 140,
-      "total_clone_uniques": 69,
+      "total_clones": 146,
+      "total_clone_uniques": 72,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -28448,13 +28548,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "diet-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 40,
+      "total_clones": 33,
       "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/diet-academy",
@@ -29803,13 +29908,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ds-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
+      "total_clones": 30,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ds-academy",
@@ -31158,14 +31268,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "dumbbell-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
-      "total_clone_uniques": 19,
+      "total_clones": 18,
+      "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/dumbbell-academy",
       "daily": [
@@ -32513,14 +32628,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "endchan-auto-uploader": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 134,
-      "total_clone_uniques": 68,
+      "total_clones": 146,
+      "total_clone_uniques": 70,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -33868,13 +33988,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "english-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 24,
+      "total_clones": 17,
       "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/english-academy",
@@ -35223,13 +35348,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "eps-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
+      "total_clones": 32,
       "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/eps-academy",
@@ -36578,14 +36708,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "facebook-auto-uploader": {
       "total_views": 73,
       "total_uniques": 30,
-      "total_clones": 104,
-      "total_clone_uniques": 48,
+      "total_clones": 93,
+      "total_clone_uniques": 43,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -37933,13 +38068,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "facilitator-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 47,
+      "total_clones": 40,
       "total_clone_uniques": 26,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/facilitator-academy",
@@ -39288,14 +39428,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fc2-auto-uploader": {
       "total_views": 18,
       "total_uniques": 14,
-      "total_clones": 434,
-      "total_clone_uniques": 142,
+      "total_clones": 447,
+      "total_clone_uniques": 145,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -40643,14 +40788,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fitness-affiliate-blog": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 131,
-      "total_clone_uniques": 47,
+      "total_clones": 123,
+      "total_clone_uniques": 44,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fitness-affiliate-blog",
       "daily": [
@@ -41993,13 +42143,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fp-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 24,
+      "total_clones": 17,
       "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fp-academy",
@@ -43348,13 +43503,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "framework-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 41,
+      "total_clones": 34,
       "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/framework-academy",
@@ -44703,14 +44863,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "gakureki-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
-      "total_clone_uniques": 20,
+      "total_clones": 17,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/gakureki-academy",
       "daily": [
@@ -46058,14 +46223,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "genka-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 48,
-      "total_clone_uniques": 25,
+      "total_clones": 19,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/genka-academy",
       "daily": [
@@ -47411,6 +47581,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -48768,13 +48943,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "hitokuchi-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 36,
+      "total_clones": 29,
       "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/hitokuchi-academy",
@@ -50123,13 +50303,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "intimacy-academy": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 23,
+      "total_clones": 18,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/intimacy-academy",
@@ -51478,14 +51663,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "invest-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 51,
-      "total_clone_uniques": 26,
+      "total_clones": 22,
+      "total_clone_uniques": 14,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/invest-academy",
       "daily": [
@@ -52833,13 +53023,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "keiba-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 42,
+      "total_clones": 35,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/keiba-academy",
@@ -54188,13 +54383,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "leadership-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
+      "total_clones": 30,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/leadership-academy",
@@ -55543,13 +55743,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "legal-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 25,
+      "total_clones": 18,
       "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/legal-academy",
@@ -56898,14 +57103,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "livedoor-auto-poster": {
       "total_views": 7,
       "total_uniques": 3,
-      "total_clones": 11,
-      "total_clone_uniques": 5,
+      "total_clones": 12,
+      "total_clone_uniques": 7,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -58253,14 +58463,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "livedoor-auto-uploader": {
       "total_views": 4,
       "total_uniques": 2,
-      "total_clones": 68,
-      "total_clone_uniques": 34,
+      "total_clones": 95,
+      "total_clone_uniques": 45,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -59608,14 +59823,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "logical-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 39,
-      "total_clone_uniques": 19,
+      "total_clones": 18,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/logical-academy",
       "daily": [
@@ -60963,13 +61183,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "market-size-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 38,
+      "total_clones": 31,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/market-size-academy",
@@ -62318,13 +62543,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "marketing-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
+      "total_clones": 30,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/marketing-academy",
@@ -63673,13 +63903,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "mgmt-accounting-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 43,
+      "total_clones": 36,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/mgmt-accounting-academy",
@@ -65028,13 +65263,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "mixi-auto-uploader": {
       "total_views": 6,
       "total_uniques": 4,
-      "total_clones": 135,
+      "total_clones": 134,
       "total_clone_uniques": 70,
       "is_github_pages": false,
       "homepage": "",
@@ -66381,6 +66621,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -67738,6 +67983,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -69091,6 +69341,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -70448,6 +70703,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -71801,6 +72061,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -73158,6 +73423,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -74511,6 +74781,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -75868,14 +76143,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-idle-game": {
       "total_views": 3,
       "total_uniques": 3,
-      "total_clones": 47,
-      "total_clone_uniques": 25,
+      "total_clones": 27,
+      "total_clone_uniques": 18,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/muscle-idle-game",
       "daily": [
@@ -77221,6 +77501,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -78578,6 +78863,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -79931,6 +80221,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -81288,14 +81583,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-puzzle-game": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 5,
-      "total_clone_uniques": 5,
+      "total_clones": 6,
+      "total_clone_uniques": 6,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -82643,14 +82943,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-quiz": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 8,
-      "total_clone_uniques": 6,
+      "total_clones": 9,
+      "total_clone_uniques": 7,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -83996,6 +84301,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -85353,6 +85663,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -86706,6 +87021,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -88063,6 +88383,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -89416,6 +89741,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -90773,6 +91103,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -92126,6 +92461,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -93483,6 +93823,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -94836,6 +95181,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -96193,6 +96543,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -97546,6 +97901,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -98903,6 +99263,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -100256,6 +100621,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -101613,14 +101983,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "musclelove-games": {
       "total_views": 17,
       "total_uniques": 9,
-      "total_clones": 184,
-      "total_clone_uniques": 85,
+      "total_clones": 166,
+      "total_clone_uniques": 80,
       "is_github_pages": true,
       "homepage": "https://musclelove-games.vercel.app",
       "daily": [
@@ -102968,14 +103343,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "nanpa-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 52,
-      "total_clone_uniques": 27,
+      "total_clones": 32,
+      "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/nanpa-academy",
       "daily": [
@@ -104323,13 +104703,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "negotiation-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
+      "total_clones": 32,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/negotiation-academy",
@@ -105678,13 +106063,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "neko-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 23,
+      "total_clones": 16,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/neko-academy",
@@ -107033,14 +107423,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "nomikai-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 53,
-      "total_clone_uniques": 28,
+      "total_clones": 18,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/nomikai-academy",
       "daily": [
@@ -108388,14 +108783,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ono-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 43,
-      "total_clone_uniques": 22,
+      "total_clones": 19,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ono-academy",
       "daily": [
@@ -109743,13 +110143,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "osake-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 22,
+      "total_clones": 15,
       "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/osake-academy",
@@ -111098,13 +111503,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "otsuka-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 39,
+      "total_clones": 32,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/otsuka-academy",
@@ -112453,14 +112863,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pachinko-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 49,
-      "total_clone_uniques": 25,
+      "total_clones": 30,
+      "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pachinko-academy",
       "daily": [
@@ -113808,14 +114223,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pachislot-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 53,
-      "total_clone_uniques": 28,
+      "total_clones": 30,
+      "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pachislot-academy",
       "daily": [
@@ -115163,14 +115583,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pharma-ai-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 43,
-      "total_clone_uniques": 23,
+      "total_clones": 35,
+      "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pharma-ai-lab",
       "daily": [
@@ -116518,14 +116943,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pharma-db-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
-      "total_clone_uniques": 20,
+      "total_clones": 17,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pharma-db-academy",
       "daily": [
@@ -117873,13 +118303,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pharma-sales-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 24,
+      "total_clones": 17,
       "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pharma-sales-academy",
@@ -119228,14 +119663,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "philosophy-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 41,
-      "total_clone_uniques": 23,
+      "total_clones": 21,
+      "total_clone_uniques": 15,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/philosophy-academy",
       "daily": [
@@ -120583,13 +121023,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "photo-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 42,
+      "total_clones": 35,
       "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/photo-academy",
@@ -121938,14 +122383,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pk-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 48,
-      "total_clone_uniques": 25,
+      "total_clones": 20,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pk-academy",
       "daily": [
@@ -123293,14 +123743,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ppd-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 45,
-      "total_clone_uniques": 25,
+      "total_clones": 25,
+      "total_clone_uniques": 18,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ppd-academy",
       "daily": [
@@ -124648,14 +125103,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "presentation-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 48,
-      "total_clone_uniques": 24,
+      "total_clones": 31,
+      "total_clone_uniques": 18,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/presentation-academy",
       "daily": [
@@ -126003,13 +126463,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "programming-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 22,
+      "total_clones": 17,
       "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/programming-academy",
@@ -127358,14 +127823,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "psychology-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 39,
-      "total_clone_uniques": 22,
+      "total_clones": 18,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/psychology-academy",
       "daily": [
@@ -128713,13 +129183,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "quantum-brief": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 38,
+      "total_clones": 36,
       "total_clone_uniques": 24,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/quantum-brief",
@@ -130068,13 +130543,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "racehorse-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 24,
+      "total_clones": 17,
       "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/racehorse-academy",
@@ -131423,6 +131903,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -132539,8 +133024,8 @@
     "realestate-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 54,
-      "total_clone_uniques": 27,
+      "total_clones": 32,
+      "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/realestate-academy",
       "daily": [
@@ -133888,14 +134373,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "realtor-miku-property-watch": {
       "total_views": 6,
       "total_uniques": 4,
-      "total_clones": 179,
-      "total_clone_uniques": 81,
+      "total_clones": 149,
+      "total_clone_uniques": 66,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -135243,14 +135733,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "recruitment-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 50,
-      "total_clone_uniques": 26,
+      "total_clones": 29,
+      "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/recruitment-academy",
       "daily": [
@@ -136598,14 +137093,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "retention-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 49,
-      "total_clone_uniques": 25,
+      "total_clones": 27,
+      "total_clone_uniques": 17,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/retention-academy",
       "daily": [
@@ -137953,14 +138453,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sas-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 53,
-      "total_clone_uniques": 29,
+      "total_clones": 29,
+      "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sas-academy",
       "daily": [
@@ -139308,14 +139813,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sas-graph-academy": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 41,
-      "total_clone_uniques": 22,
+      "total_clones": 33,
+      "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sas-graph-academy",
       "daily": [
@@ -140663,14 +141173,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sdrg-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 58,
-      "total_clone_uniques": 27,
+      "total_clones": 40,
+      "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdrg-academy",
       "daily": [
@@ -142018,13 +142533,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sdtm-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 23,
+      "total_clones": 16,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdtm-academy",
@@ -143373,14 +143893,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sdtm-automation-academy": {
       "total_views": 3,
       "total_uniques": 3,
-      "total_clones": 50,
-      "total_clone_uniques": 26,
+      "total_clones": 17,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdtm-automation-academy",
       "daily": [
@@ -144728,13 +145253,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sdtm-spec-academy": {
       "total_views": 8,
       "total_uniques": 2,
-      "total_clones": 35,
+      "total_clones": 30,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdtm-spec-academy",
@@ -146083,13 +146613,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "senju-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 36,
+      "total_clones": 29,
       "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/senju-academy",
@@ -147438,13 +147973,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "shionogi-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 43,
+      "total_clones": 36,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/shionogi-academy",
@@ -148793,13 +149333,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sleep-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 40,
+      "total_clones": 33,
       "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sleep-academy",
@@ -150148,13 +150693,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "smalltalk-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 40,
+      "total_clones": 33,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/smalltalk-academy",
@@ -151503,13 +152053,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "snbl-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 23,
+      "total_clones": 16,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/snbl-academy",
@@ -152858,13 +153413,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sns-ops-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 22,
+      "total_clones": 17,
       "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sns-ops-academy",
@@ -154213,14 +154773,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "social-structure-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 52,
-      "total_clone_uniques": 27,
+      "total_clones": 16,
+      "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/social-structure-academy",
       "daily": [
@@ -155568,14 +156133,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "stat-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 51,
-      "total_clone_uniques": 27,
+      "total_clones": 34,
+      "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/stat-academy",
       "daily": [
@@ -156923,13 +157493,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "subsidy-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 40,
+      "total_clones": 33,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/subsidy-academy",
@@ -158278,14 +158853,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "tax-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 42,
-      "total_clone_uniques": 24,
+      "total_clones": 34,
+      "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/tax-academy",
       "daily": [
@@ -159633,14 +160213,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "tfl-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 44,
-      "total_clone_uniques": 24,
+      "total_clones": 20,
+      "total_clone_uniques": 14,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/tfl-academy",
       "daily": [
@@ -160988,13 +161573,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "tlf-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 39,
+      "total_clones": 32,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/tlf-academy",
@@ -162341,6 +162931,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -163698,14 +164293,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "wine-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 38,
-      "total_clone_uniques": 20,
+      "total_clones": 19,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/wine-academy",
       "daily": [
@@ -165053,13 +165653,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "x-auto-uploader": {
       "total_views": 57,
       "total_uniques": 54,
-      "total_clones": 182,
+      "total_clones": 185,
       "total_clone_uniques": 87,
       "is_github_pages": false,
       "homepage": "",
@@ -166408,13 +167013,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "anime-navi": {
       "total_views": 46,
       "total_uniques": 15,
-      "total_clones": 163,
+      "total_clones": 146,
       "total_clone_uniques": 50,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/anime-navi",
@@ -167753,14 +168363,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "blog-audit": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 252,
-      "total_clone_uniques": 112,
+      "total_clones": 240,
+      "total_clone_uniques": 111,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/blog-audit",
       "daily": [
@@ -169096,6 +169711,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -170443,14 +171063,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "claude-ai-guide": {
       "total_views": 9,
       "total_uniques": 4,
-      "total_clones": 16,
-      "total_clone_uniques": 15,
+      "total_clones": 14,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/claude-ai-guide",
       "daily": [
@@ -171788,14 +172413,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "copilot-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 9,
-      "total_clone_uniques": 9,
+      "total_clones": 8,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/copilot-lab",
       "daily": [
@@ -173131,6 +173761,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -174478,14 +175113,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "entsuma": {
       "total_views": 65,
       "total_uniques": 33,
-      "total_clones": 309,
-      "total_clone_uniques": 115,
+      "total_clones": 262,
+      "total_clone_uniques": 103,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/entsuma",
       "daily": [
@@ -175823,14 +176463,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "eronavi": {
       "total_views": 90,
       "total_uniques": 3,
-      "total_clones": 246,
-      "total_clone_uniques": 79,
+      "total_clones": 210,
+      "total_clone_uniques": 69,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/eronavi",
       "daily": [
@@ -177168,14 +177813,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fetish-dendo": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 250,
-      "total_clone_uniques": 90,
+      "total_clones": 176,
+      "total_clone_uniques": 67,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fetish-dendo",
       "daily": [
@@ -178513,14 +179163,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "gemini-ai-master": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 37,
-      "total_clone_uniques": 24,
+      "total_clones": 23,
+      "total_clone_uniques": 16,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/gemini-ai-master",
       "daily": [
@@ -179858,14 +180513,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "nijigen-realize": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 290,
-      "total_clone_uniques": 102,
+      "total_clones": 251,
+      "total_clone_uniques": 93,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/nijigen-realize",
       "daily": [
@@ -181203,14 +181863,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ntr-navi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 287,
-      "total_clone_uniques": 101,
+      "total_clones": 208,
+      "total_clone_uniques": 73,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ntr-navi",
       "daily": [
@@ -182548,14 +183213,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "oppai-paradise": {
       "total_views": 253,
       "total_uniques": 108,
-      "total_clones": 287,
-      "total_clone_uniques": 101,
+      "total_clones": 233,
+      "total_clone_uniques": 89,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/oppai-paradise",
       "daily": [
@@ -183893,14 +184563,19 @@
           "date": "2026-12-07",
           "views": 1,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "shiroto-squad": {
       "total_views": 8,
       "total_uniques": 4,
-      "total_clones": 281,
-      "total_clone_uniques": 104,
+      "total_clones": 269,
+      "total_clone_uniques": 105,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/shiroto-squad",
       "daily": [
@@ -185238,14 +185913,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "vr-eros": {
       "total_views": 5,
       "total_uniques": 5,
-      "total_clones": 248,
-      "total_clone_uniques": 91,
+      "total_clones": 194,
+      "total_clone_uniques": 77,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/vr-eros",
       "daily": [
@@ -186583,14 +187263,19 @@
           "date": "2026-12-07",
           "views": 1,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-tool-hub": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 53,
-      "total_clone_uniques": 26,
+      "total_clones": 37,
+      "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-tool-hub",
       "daily": [
@@ -187928,14 +188613,19 @@
           "date": "2026-12-07",
           "views": 1,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "antigravity-guide": {
       "total_views": 9,
       "total_uniques": 4,
-      "total_clones": 23,
-      "total_clone_uniques": 14,
+      "total_clones": 17,
+      "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/antigravity-guide",
       "daily": [
@@ -189273,13 +189963,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "aqua-voice-guide": {
       "total_views": 3,
       "total_uniques": 2,
-      "total_clones": 33,
+      "total_clones": 31,
       "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/aqua-voice-guide",
@@ -190618,14 +191313,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "blog-engine": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 54,
-      "total_clone_uniques": 23,
+      "total_clones": 31,
+      "total_clone_uniques": 14,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -191963,13 +192663,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "bodymake-dojo": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 42,
+      "total_clones": 40,
       "total_clone_uniques": 25,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/bodymake-dojo",
@@ -193308,13 +194013,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "bodyweight-mastery": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 34,
+      "total_clones": 32,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/bodyweight-mastery",
@@ -194653,14 +195363,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "bolt-new-guide": {
       "total_views": 3,
       "total_uniques": 3,
-      "total_clones": 35,
-      "total_clone_uniques": 23,
+      "total_clones": 21,
+      "total_clone_uniques": 16,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/bolt-new-guide",
       "daily": [
@@ -195998,6 +196713,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -196209,8 +196929,8 @@
     "crypto-beginner": {
       "total_views": 3,
       "total_uniques": 2,
-      "total_clones": 38,
-      "total_clone_uniques": 24,
+      "total_clones": 36,
+      "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/crypto-beginner",
       "daily": [
@@ -197548,13 +198268,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "cursor-ai-master": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 17,
+      "total_clones": 15,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/cursor-ai-master",
@@ -198888,13 +199613,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "deepseek-navi": {
       "total_views": 5,
       "total_uniques": 2,
-      "total_clones": 40,
+      "total_clones": 38,
       "total_clone_uniques": 28,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/deepseek-navi",
@@ -200233,14 +200963,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "elevenlabs-guide": {
       "total_views": 4,
       "total_uniques": 3,
-      "total_clones": 37,
-      "total_clone_uniques": 15,
+      "total_clones": 31,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/elevenlabs-guide",
       "daily": [
@@ -201578,6 +202313,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -201684,7 +202424,7 @@
     "flux-ai-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 20,
+      "total_clones": 18,
       "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/flux-ai-lab",
@@ -203023,6 +203763,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -203134,8 +203879,8 @@
     "goods-lab": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 274,
-      "total_clone_uniques": 101,
+      "total_clones": 211,
+      "total_clone_uniques": 81,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/goods-lab",
       "daily": [
@@ -204468,14 +205213,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "grok-ai-guide": {
       "total_views": 9,
       "total_uniques": 6,
-      "total_clones": 37,
-      "total_clone_uniques": 24,
+      "total_clones": 38,
+      "total_clone_uniques": 25,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/grok-ai-guide",
       "daily": [
@@ -205813,14 +206563,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "japan-travel-navi": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 59,
-      "total_clone_uniques": 23,
+      "total_clones": 48,
+      "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/japan-travel-navi",
       "daily": [
@@ -207156,6 +207911,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -208498,14 +209258,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "lovable-guide": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 23,
-      "total_clone_uniques": 15,
+      "total_clones": 18,
+      "total_clone_uniques": 14,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/lovable-guide",
       "daily": [
@@ -209843,14 +210608,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "mahjong-sensei": {
       "total_views": 20,
       "total_uniques": 3,
-      "total_clones": 18,
-      "total_clone_uniques": 11,
+      "total_clones": 14,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/mahjong-sensei",
       "daily": [
@@ -211188,14 +211958,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "manus-ai-guide": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 36,
-      "total_clone_uniques": 24,
+      "total_clones": 33,
+      "total_clone_uniques": 22,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/manus-ai-guide",
       "daily": [
@@ -212528,14 +213303,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "midjourney-master": {
       "total_views": 4,
       "total_uniques": 4,
-      "total_clones": 35,
-      "total_clone_uniques": 22,
+      "total_clones": 32,
+      "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/midjourney-master",
       "daily": [
@@ -213873,14 +214653,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-science-lab": {
       "total_views": 4,
       "total_uniques": 3,
-      "total_clones": 6,
-      "total_clone_uniques": 6,
+      "total_clones": 8,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/muscle-science-lab",
       "daily": [
@@ -215218,14 +216003,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "n8n-master": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 19,
-      "total_clone_uniques": 12,
+      "total_clones": 18,
+      "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/n8n-master",
       "daily": [
@@ -216561,6 +217351,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -217908,13 +218703,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "perplexity-ai-guide": {
       "total_views": 118,
       "total_uniques": 15,
-      "total_clones": 36,
+      "total_clones": 34,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/perplexity-ai-guide",
@@ -219253,6 +220053,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -219554,7 +220359,7 @@
     "recovery-master": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 18,
+      "total_clones": 16,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/recovery-master",
@@ -220891,6 +221696,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -222238,13 +223048,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "runway-creators-guide": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 18,
+      "total_clones": 16,
       "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/runway-creators-guide",
@@ -223583,14 +224398,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sleep-mental-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 19,
-      "total_clone_uniques": 12,
+      "total_clones": 17,
+      "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sleep-mental-lab",
       "daily": [
@@ -224928,13 +225748,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "suno-music-lab": {
       "total_views": 42,
       "total_uniques": 24,
-      "total_clones": 20,
+      "total_clones": 18,
       "total_clone_uniques": 14,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/suno-music-lab",
@@ -226268,13 +227093,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "typeless-guide": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 17,
+      "total_clones": 15,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/typeless-guide",
@@ -227613,13 +228443,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "veo-ai-master": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 21,
+      "total_clones": 19,
       "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/veo-ai-master",
@@ -228956,6 +229791,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -230303,14 +231143,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fukugyo-hyakka": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 40,
-      "total_clone_uniques": 19,
+      "total_clones": 18,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fukugyo-hyakka",
       "daily": [
@@ -231643,14 +232488,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "MuscleLove-777.github.io": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 351,
-      "total_clone_uniques": 113,
+      "total_clones": 331,
+      "total_clone_uniques": 112,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/MuscleLove-777.github.io",
       "daily": [
@@ -232983,13 +233833,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "armwrestling-girls-navi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 10,
+      "total_clones": 12,
       "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/armwrestling-girls-navi",
@@ -234298,14 +235153,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "female-physique-queens": {
       "total_views": 3,
       "total_uniques": 3,
-      "total_clones": 7,
-      "total_clone_uniques": 7,
+      "total_clones": 10,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/female-physique-queens",
       "daily": [
@@ -235608,13 +236468,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fighting-girls-navi": {
       "total_views": 5,
       "total_uniques": 5,
-      "total_clones": 11,
+      "total_clones": 13,
       "total_clone_uniques": 11,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fighting-girls-navi",
@@ -236918,14 +237783,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "joshi-prowrestling-navi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/joshi-prowrestling-navi",
       "daily": [
@@ -238228,13 +239098,18 @@
           "date": "2026-12-07",
           "views": 1,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-meal-girls": {
       "total_views": 15,
       "total_uniques": 8,
-      "total_clones": 8,
+      "total_clones": 10,
       "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/muscle-meal-girls",
@@ -239543,13 +240418,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "overseas-fitness-girls": {
       "total_views": 3,
       "total_uniques": 2,
-      "total_clones": 10,
+      "total_clones": 12,
       "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/overseas-fitness-girls",
@@ -240858,13 +241738,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "physique-girls-navi": {
       "total_views": 6,
       "total_uniques": 2,
-      "total_clones": 9,
+      "total_clones": 11,
       "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/physique-girls-navi",
@@ -242168,13 +243053,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fair-trade-compass": {
       "total_views": 6,
       "total_uniques": 2,
-      "total_clones": 35,
+      "total_clones": 32,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fair-trade-compass",
@@ -243388,14 +244278,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "index-stocks-compass": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 1006,
-      "total_clone_uniques": 124,
+      "total_clones": 930,
+      "total_clone_uniques": 98,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/index-stocks-compass",
       "daily": [
@@ -244608,14 +245503,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-fukugyo-compass": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 46,
-      "total_clone_uniques": 23,
+      "total_clones": 29,
+      "total_clone_uniques": 17,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-fukugyo-compass",
       "daily": [
@@ -245823,14 +246723,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-money-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 51,
-      "total_clone_uniques": 26,
+      "total_clones": 33,
+      "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-money-compass",
       "daily": [
@@ -247033,14 +247938,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-tenshoku-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 52,
-      "total_clone_uniques": 28,
+      "total_clones": 20,
+      "total_clone_uniques": 13,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-tenshoku-compass",
       "daily": [
@@ -248248,13 +249158,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-video-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 19,
+      "total_clones": 16,
       "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-video-lab",
@@ -249463,14 +250378,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "credit-card-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 49,
-      "total_clone_uniques": 25,
+      "total_clones": 17,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/credit-card-compass",
       "daily": [
@@ -250673,13 +251593,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "furusato-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 38,
+      "total_clones": 33,
       "total_clone_uniques": 21,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/furusato-compass",
@@ -251883,13 +252808,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "hikari-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 21,
+      "total_clones": 16,
       "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/hikari-compass",
@@ -253093,14 +254023,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "prompt-archive-oiacoes": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 69,
-      "total_clone_uniques": 38,
+      "total_clones": 33,
+      "total_clone_uniques": 27,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/prompt-archive-oiacoes",
       "daily": [
@@ -254308,13 +255243,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sim-compass": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 24,
+      "total_clones": 19,
       "total_clone_uniques": 12,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sim-compass",
@@ -255518,13 +256458,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "water-server-hikaku": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 46,
+      "total_clones": 41,
       "total_clone_uniques": 23,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/water-server-hikaku",
@@ -256728,13 +257673,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "3d-printer-lab": {
       "total_views": 5,
       "total_uniques": 4,
-      "total_clones": 16,
+      "total_clones": 14,
       "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/3d-printer-lab",
@@ -257928,14 +258878,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-news-digest": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 20,
-      "total_clone_uniques": 15,
+      "total_clones": 21,
+      "total_clone_uniques": 16,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -259128,14 +260083,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "anauma-finder": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 4,
-      "total_clone_uniques": 4,
+      "total_clones": 5,
+      "total_clone_uniques": 5,
       "is_github_pages": false,
       "homepage": "https://musclelove-777.github.io/anauma-finder",
       "daily": [
@@ -260326,6 +261286,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -261523,14 +262488,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "electric-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/electric-compass",
       "daily": [
@@ -262718,14 +263688,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fudosan-compass": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 7,
-      "total_clone_uniques": 7,
+      "total_clones": 8,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fudosan-compass",
       "daily": [
@@ -263918,14 +264893,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fukugyo-tax-navi": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 30,
-      "total_clone_uniques": 18,
+      "total_clones": 16,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fukugyo-tax-navi",
       "daily": [
@@ -265116,6 +266096,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -266311,6 +267296,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -267513,14 +268503,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "mahjong-dojo-navi": {
       "total_views": 7,
       "total_uniques": 6,
-      "total_clones": 44,
-      "total_clone_uniques": 25,
+      "total_clones": 24,
+      "total_clone_uniques": 15,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/mahjong-dojo-navi",
       "daily": [
@@ -268713,14 +269708,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "matching-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/matching-compass",
       "daily": [
@@ -269911,6 +270911,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -271113,14 +272118,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "paper-bet-dashboard": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 64,
-      "total_clone_uniques": 32,
+      "total_clones": 44,
+      "total_clone_uniques": 26,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/paper-bet-dashboard",
       "daily": [
@@ -272313,14 +273323,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pet-hoken-compass": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 6,
-      "total_clone_uniques": 6,
+      "total_clones": 7,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pet-hoken-compass",
       "daily": [
@@ -273508,13 +274523,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pointkatsu-compass": {
       "total_views": 10,
       "total_uniques": 2,
-      "total_clones": 16,
+      "total_clones": 13,
       "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pointkatsu-compass",
@@ -274708,14 +275728,19 @@
           "date": "2026-12-07",
           "views": 5,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "shokuzai-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/shokuzai-compass",
       "daily": [
@@ -275903,13 +276928,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "taishoku-navi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 7,
+      "total_clones": 6,
       "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/taishoku-navi",
@@ -277103,13 +278133,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "term-cat-manga": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 72,
+      "total_clones": 57,
       "total_clone_uniques": 33,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/term-cat-manga",
@@ -278301,6 +279336,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
@@ -279503,13 +280543,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "whitening-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 32,
+      "total_clones": 29,
       "total_clone_uniques": 19,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/whitening-compass",
@@ -280703,14 +281748,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "idle-ai-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 4,
-      "total_clone_uniques": 4,
+      "total_clones": 5,
+      "total_clone_uniques": 5,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-ai-lab",
       "daily": [
@@ -281893,14 +282943,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "idle-aru": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 7,
-      "total_clone_uniques": 7,
+      "total_clones": 8,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-aru",
       "daily": [
@@ -283083,14 +284138,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "idle-end": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 6,
-      "total_clone_uniques": 6,
+      "total_clones": 7,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-end",
       "daily": [
@@ -284273,14 +285333,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "idle-roi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 7,
-      "total_clone_uniques": 7,
+      "total_clones": 8,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-roi",
       "daily": [
@@ -285463,14 +286528,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "idle-yarakashi": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-yarakashi",
       "daily": [
@@ -286653,13 +287723,18 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-walk": {
       "total_views": 10,
       "total_uniques": 8,
-      "total_clones": 53,
+      "total_clones": 33,
       "total_clone_uniques": 20,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/muscle-walk",
@@ -287843,6 +288918,11 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -288728,14 +289808,19 @@
           "date": "2026-12-07",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "instagram-auto-uploader": {
       "total_views": 22,
       "total_uniques": 15,
-      "total_clones": 163,
-      "total_clone_uniques": 78,
+      "total_clones": 157,
+      "total_clone_uniques": 75,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -289601,6 +290686,11 @@
         },
         {
           "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
           "views": 0,
           "uniques": 0
         }
