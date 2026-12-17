@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T16:27:35.361550+00:00",
+  "last_updated": "2026-12-17T12:02:05.986291+00:00",
   "repos": {
     "academy-index": {
       "total_views": 1,
@@ -1393,14 +1393,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "access-tracker": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 115,
-      "total_clone_uniques": 50,
+      "total_clones": 128,
+      "total_clone_uniques": 54,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -2781,6 +2786,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -5579,8 +5589,8 @@
     "adrg-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/adrg-academy",
       "daily": [
@@ -6966,6 +6976,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -8363,6 +8378,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -9756,6 +9776,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -11159,8 +11184,8 @@
     "ameblo-auto-uploader": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 184,
-      "total_clone_uniques": 72,
+      "total_clones": 169,
+      "total_clone_uniques": 68,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -12548,14 +12573,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "bank-loan-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 14,
-      "total_clone_uniques": 11,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/bank-loan-academy",
       "daily": [
@@ -13941,6 +13971,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -15344,8 +15379,8 @@
     "booru-auto-uploader": {
       "total_views": 4,
       "total_uniques": 4,
-      "total_clones": 135,
-      "total_clone_uniques": 63,
+      "total_clones": 149,
+      "total_clone_uniques": 70,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -16731,6 +16766,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -18126,6 +18166,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -19529,8 +19574,8 @@
     "company-setup-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/company-setup-academy",
       "daily": [
@@ -20918,14 +20963,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "cooking-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/cooking-academy",
       "daily": [
@@ -22311,6 +22361,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -23708,14 +23763,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "csv-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/csv-academy",
       "daily": [
@@ -25103,14 +25163,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "customer-analysis-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/customer-analysis-academy",
       "daily": [
@@ -26496,6 +26561,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -27893,14 +27963,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "deviantart-auto-uploader": {
       "total_views": 7,
       "total_uniques": 7,
-      "total_clones": 139,
-      "total_clone_uniques": 63,
+      "total_clones": 122,
+      "total_clone_uniques": 55,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -29286,6 +29361,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -30681,6 +30761,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -32084,8 +32169,8 @@
     "dumbbell-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/dumbbell-academy",
       "daily": [
@@ -33473,14 +33558,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "endchan-auto-uploader": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 132,
-      "total_clone_uniques": 59,
+      "total_clones": 131,
+      "total_clone_uniques": 58,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -34868,14 +34958,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "english-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 10,
-      "total_clone_uniques": 7,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/english-academy",
       "daily": [
@@ -36263,14 +36358,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "eps-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/eps-academy",
       "daily": [
@@ -37658,14 +37758,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "facebook-auto-uploader": {
       "total_views": 73,
       "total_uniques": 30,
-      "total_clones": 69,
-      "total_clone_uniques": 33,
+      "total_clones": 80,
+      "total_clone_uniques": 36,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -39051,6 +39156,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -40454,8 +40564,8 @@
     "fc2-auto-uploader": {
       "total_views": 18,
       "total_uniques": 14,
-      "total_clones": 481,
-      "total_clone_uniques": 158,
+      "total_clones": 490,
+      "total_clone_uniques": 157,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -41843,14 +41953,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fitness-affiliate-blog": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 115,
-      "total_clone_uniques": 41,
+      "total_clones": 117,
+      "total_clone_uniques": 42,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fitness-affiliate-blog",
       "daily": [
@@ -43233,14 +43348,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fp-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fp-academy",
       "daily": [
@@ -44626,6 +44746,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -46023,14 +46148,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "gakureki-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/gakureki-academy",
       "daily": [
@@ -47416,6 +47546,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -48819,8 +48954,8 @@
     "hatena-auto-uploader": {
       "total_views": 6,
       "total_uniques": 5,
-      "total_clones": 18,
-      "total_clone_uniques": 15,
+      "total_clones": 14,
+      "total_clone_uniques": 11,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -50206,6 +50341,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -51601,6 +51741,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -54393,6 +54538,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -55788,14 +55938,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "leadership-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/leadership-academy",
       "daily": [
@@ -57183,14 +57338,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "legal-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/legal-academy",
       "daily": [
@@ -58578,14 +58738,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "livedoor-auto-poster": {
       "total_views": 7,
       "total_uniques": 3,
-      "total_clones": 8,
-      "total_clone_uniques": 8,
+      "total_clones": 7,
+      "total_clone_uniques": 7,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -59973,13 +60138,18 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "livedoor-auto-uploader": {
       "total_views": 4,
       "total_uniques": 2,
-      "total_clones": 135,
+      "total_clones": 146,
       "total_clone_uniques": 48,
       "is_github_pages": false,
       "homepage": "",
@@ -61366,6 +61536,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -62763,6 +62938,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -64158,14 +64338,19 @@
           "date": "2026-12-15",
           "views": 1,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "marketing-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/marketing-academy",
       "daily": [
@@ -65551,6 +65736,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -66948,14 +67138,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "mixi-auto-uploader": {
       "total_views": 6,
       "total_uniques": 4,
-      "total_clones": 114,
-      "total_clone_uniques": 55,
+      "total_clones": 126,
+      "total_clone_uniques": 60,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -68341,6 +68536,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -69738,6 +69938,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -71131,6 +71336,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -72528,6 +72738,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -73923,6 +74138,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -75316,6 +75536,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -78108,6 +78333,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -79501,6 +79731,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -80898,6 +81133,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -82291,6 +82531,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -83688,6 +83933,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -85081,6 +85331,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -87873,10 +88128,2815 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "muscle-rhythm": {
+      "total_views": 0,
+      "total_uniques": 0,
+      "total_clones": 9,
+      "total_clone_uniques": 9,
+      "is_github_pages": false,
+      "homepage": "",
+      "daily": [
+        {
+          "date": "2026-03-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
+        }
+      ]
+    },
+    "muscle-roulette": {
+      "total_views": 0,
+      "total_uniques": 0,
+      "total_clones": 6,
+      "total_clone_uniques": 6,
+      "is_github_pages": false,
+      "homepage": "",
+      "daily": [
+        {
+          "date": "2026-03-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-03-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-04-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-05-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-06-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-07-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-08-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-09-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-10-31",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-16",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-17",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-18",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-19",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-20",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-21",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-22",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-23",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-01",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-02",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-03",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-04",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-05",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-06",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-07",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-11",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-12",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-14",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
+        }
+      ]
+    },
+    "muscle-runner": {
       "total_views": 0,
       "total_uniques": 0,
       "total_clones": 10,
@@ -89268,2794 +92328,9 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
-        }
-      ]
-    },
-    "muscle-roulette": {
-      "total_views": 0,
-      "total_uniques": 0,
-      "total_clones": 7,
-      "total_clone_uniques": 7,
-      "is_github_pages": false,
-      "homepage": "",
-      "daily": [
-        {
-          "date": "2026-03-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-15",
-          "views": 0,
-          "uniques": 0
-        }
-      ]
-    },
-    "muscle-runner": {
-      "total_views": 0,
-      "total_uniques": 0,
-      "total_clones": 9,
-      "total_clone_uniques": 9,
-      "is_github_pages": false,
-      "homepage": "",
-      "daily": [
-        {
-          "date": "2026-03-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-03-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-04-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-05-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-06-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-07-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-08-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-09-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-10-31",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-14",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-15",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-16",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-17",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-18",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-19",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-20",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-21",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-22",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-23",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-24",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-25",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-26",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-27",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-28",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-29",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-11-30",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-01",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-02",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-03",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-04",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-05",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-06",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-07",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-08",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-09",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-10",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-11",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-12",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-13",
-          "views": 0,
-          "uniques": 0
-        },
-        {
-          "date": "2026-12-14",
-          "views": 0,
-          "uniques": 0
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -96243,6 +96518,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -97638,6 +97918,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -99031,6 +99316,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -101823,6 +102113,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -104613,14 +104908,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "musclelove-games": {
       "total_views": 25,
       "total_uniques": 11,
-      "total_clones": 203,
-      "total_clone_uniques": 91,
+      "total_clones": 222,
+      "total_clone_uniques": 98,
       "is_github_pages": true,
       "homepage": "https://musclelove-games.vercel.app",
       "daily": [
@@ -106008,6 +106308,11 @@
           "date": "2026-12-15",
           "views": 3,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -107403,14 +107708,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "negotiation-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/negotiation-academy",
       "daily": [
@@ -108796,6 +109106,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -110199,8 +110514,8 @@
     "nomikai-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/nomikai-academy",
       "daily": [
@@ -111588,14 +111903,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ono-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ono-academy",
       "daily": [
@@ -112981,6 +113301,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -114378,14 +114703,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "otsuka-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/otsuka-academy",
       "daily": [
@@ -115771,6 +116101,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -117168,14 +117503,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pachislot-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pachislot-academy",
       "daily": [
@@ -118563,14 +118903,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pharma-ai-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pharma-ai-lab",
       "daily": [
@@ -119956,6 +120301,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -121353,14 +121703,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "pharma-sales-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pharma-sales-academy",
       "daily": [
@@ -122746,6 +123101,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -124141,6 +124501,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -125544,8 +125909,8 @@
     "pk-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/pk-academy",
       "daily": [
@@ -126933,14 +127298,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ppd-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 16,
-      "total_clone_uniques": 10,
+      "total_clones": 15,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ppd-academy",
       "daily": [
@@ -128326,6 +128696,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -131124,8 +131499,8 @@
     "psychology-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/psychology-academy",
       "daily": [
@@ -132513,14 +132888,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "quantum-brief": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 9,
-      "total_clone_uniques": 6,
+      "total_clones": 8,
+      "total_clone_uniques": 5,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/quantum-brief",
       "daily": [
@@ -133908,14 +134288,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "racehorse-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/racehorse-academy",
       "daily": [
@@ -135301,6 +135686,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -137814,7 +138204,7 @@
     "realtor-miku-property-watch": {
       "total_views": 6,
       "total_uniques": 4,
-      "total_clones": 139,
+      "total_clones": 141,
       "total_clone_uniques": 56,
       "is_github_pages": false,
       "homepage": "",
@@ -139203,14 +139593,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "recruitment-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 14,
-      "total_clone_uniques": 11,
+      "total_clones": 13,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/recruitment-academy",
       "daily": [
@@ -140596,6 +140991,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -141993,6 +142393,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -143388,6 +143793,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -144781,6 +145191,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -146184,8 +146599,8 @@
     "sdtm-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdtm-academy",
       "daily": [
@@ -147573,14 +147988,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sdtm-automation-academy": {
       "total_views": 3,
       "total_uniques": 3,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdtm-automation-academy",
       "daily": [
@@ -148968,14 +149388,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sdtm-spec-academy": {
       "total_views": 8,
       "total_uniques": 2,
-      "total_clones": 17,
-      "total_clone_uniques": 11,
+      "total_clones": 16,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sdtm-spec-academy",
       "daily": [
@@ -150361,6 +150786,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -151758,14 +152188,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "shionogi-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/shionogi-academy",
       "daily": [
@@ -153153,14 +153588,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sleep-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sleep-academy",
       "daily": [
@@ -154546,6 +154986,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -155949,8 +156394,8 @@
     "snbl-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/snbl-academy",
       "daily": [
@@ -157338,14 +157783,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sns-ops-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 13,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sns-ops-academy",
       "daily": [
@@ -158731,6 +159181,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -160128,6 +160583,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -161523,14 +161983,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "subsidy-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 10,
-      "total_clone_uniques": 7,
+      "total_clones": 9,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/subsidy-academy",
       "daily": [
@@ -162916,6 +163381,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -164319,8 +164789,8 @@
     "tfl-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/tfl-academy",
       "daily": [
@@ -165706,6 +166176,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -168498,14 +168973,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "wine-academy": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 10,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/wine-academy",
       "daily": [
@@ -169891,6 +170371,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -171294,8 +171779,8 @@
     "anime-navi": {
       "total_views": 46,
       "total_uniques": 15,
-      "total_clones": 130,
-      "total_clone_uniques": 43,
+      "total_clones": 127,
+      "total_clone_uniques": 39,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/anime-navi",
       "daily": [
@@ -172673,14 +173158,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "blog-audit": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 161,
-      "total_clone_uniques": 72,
+      "total_clones": 149,
+      "total_clone_uniques": 65,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/blog-audit",
       "daily": [
@@ -174056,6 +174546,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -175443,13 +175938,18 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "claude-ai-guide": {
       "total_views": 9,
       "total_uniques": 4,
-      "total_clones": 7,
+      "total_clones": 9,
       "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/claude-ai-guide",
@@ -176826,6 +177326,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -178211,6 +178716,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -179604,8 +180114,8 @@
     "entsuma": {
       "total_views": 67,
       "total_uniques": 35,
-      "total_clones": 258,
-      "total_clone_uniques": 98,
+      "total_clones": 246,
+      "total_clone_uniques": 91,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/entsuma",
       "daily": [
@@ -180983,13 +181493,18 @@
           "date": "2026-12-15",
           "views": 1,
           "uniques": 1
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "eronavi": {
       "total_views": 90,
       "total_uniques": 3,
-      "total_clones": 180,
+      "total_clones": 181,
       "total_clone_uniques": 56,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/eronavi",
@@ -182368,14 +182883,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "fetish-dendo": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 156,
-      "total_clone_uniques": 51,
+      "total_clones": 157,
+      "total_clone_uniques": 50,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/fetish-dendo",
       "daily": [
@@ -183753,14 +184273,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "gemini-ai-master": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 13,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/gemini-ai-master",
       "daily": [
@@ -185138,13 +185663,18 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "nijigen-realize": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 195,
+      "total_clones": 199,
       "total_clone_uniques": 72,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/nijigen-realize",
@@ -186523,14 +187053,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ntr-navi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 200,
-      "total_clone_uniques": 71,
+      "total_clones": 208,
+      "total_clone_uniques": 75,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ntr-navi",
       "daily": [
@@ -187908,14 +188443,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "oppai-paradise": {
-      "total_views": 260,
-      "total_uniques": 114,
-      "total_clones": 203,
-      "total_clone_uniques": 69,
+      "total_views": 261,
+      "total_uniques": 115,
+      "total_clones": 204,
+      "total_clone_uniques": 68,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/oppai-paradise",
       "daily": [
@@ -189293,14 +189833,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1,
+          "uniques": 1
         }
       ]
     },
     "shiroto-squad": {
       "total_views": 8,
       "total_uniques": 4,
-      "total_clones": 213,
-      "total_clone_uniques": 77,
+      "total_clones": 191,
+      "total_clone_uniques": 67,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/shiroto-squad",
       "daily": [
@@ -190678,13 +191223,18 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "vr-eros": {
       "total_views": 5,
       "total_uniques": 5,
-      "total_clones": 177,
+      "total_clones": 178,
       "total_clone_uniques": 62,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/vr-eros",
@@ -192063,14 +192613,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-tool-hub": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 15,
-      "total_clone_uniques": 10,
+      "total_clones": 13,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-tool-hub",
       "daily": [
@@ -193446,6 +194001,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -197603,6 +198163,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -200373,6 +200938,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -201756,6 +202326,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -203348,14 +203923,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "cursor-ai-master": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 11,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/cursor-ai-master",
       "daily": [
@@ -204728,14 +205308,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "deepseek-navi": {
       "total_views": 5,
       "total_uniques": 2,
-      "total_clones": 19,
-      "total_clone_uniques": 15,
+      "total_clones": 20,
+      "total_clone_uniques": 16,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/deepseek-navi",
       "daily": [
@@ -206111,6 +206696,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -207498,6 +208088,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -207604,8 +208199,8 @@
     "flux-ai-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 14,
-      "total_clone_uniques": 11,
+      "total_clones": 13,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/flux-ai-lab",
       "daily": [
@@ -208981,6 +209576,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -211853,14 +212453,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "japan-travel-navi": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 26,
-      "total_clone_uniques": 7,
+      "total_clones": 25,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/japan-travel-navi",
       "daily": [
@@ -213236,6 +213841,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -214616,6 +215226,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -216001,6 +216616,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -218768,14 +219388,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "midjourney-master": {
       "total_views": 4,
       "total_uniques": 4,
-      "total_clones": 11,
-      "total_clone_uniques": 7,
+      "total_clones": 10,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/midjourney-master",
       "daily": [
@@ -220151,6 +220776,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -222923,6 +223553,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -225691,6 +226326,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -228758,6 +229398,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -230141,6 +230786,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -231528,14 +232178,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "suno-music-lab": {
       "total_views": 42,
       "total_uniques": 24,
-      "total_clones": 12,
-      "total_clone_uniques": 9,
+      "total_clones": 13,
+      "total_clone_uniques": 10,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/suno-music-lab",
       "daily": [
@@ -232908,14 +233563,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "typeless-guide": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/typeless-guide",
       "daily": [
@@ -234291,6 +234951,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -235676,6 +236341,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -238449,8 +239119,8 @@
     "MuscleLove-777.github.io": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 268,
-      "total_clone_uniques": 84,
+      "total_clones": 287,
+      "total_clone_uniques": 92,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/MuscleLove-777.github.io",
       "daily": [
@@ -239823,14 +240493,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "armwrestling-girls-navi": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 11,
-      "total_clone_uniques": 8,
+      "total_clones": 12,
+      "total_clone_uniques": 7,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/armwrestling-girls-navi",
       "daily": [
@@ -241176,6 +241851,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -242526,6 +243206,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -246583,14 +247268,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "overseas-fitness-girls": {
       "total_views": 3,
       "total_uniques": 2,
-      "total_clones": 10,
-      "total_clone_uniques": 7,
+      "total_clones": 13,
+      "total_clone_uniques": 8,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/overseas-fitness-girls",
       "daily": [
@@ -247936,6 +248626,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -249288,6 +249983,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -250554,8 +251254,8 @@
     "index-stocks-compass": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 415,
-      "total_clone_uniques": 84,
+      "total_clones": 466,
+      "total_clone_uniques": 88,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/index-stocks-compass",
       "daily": [
@@ -251808,14 +252508,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-fukugyo-compass": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 12,
-      "total_clone_uniques": 7,
+      "total_clones": 11,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-fukugyo-compass",
       "daily": [
@@ -253061,6 +253766,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -255568,14 +256278,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ai-video-lab": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 3,
+      "total_clones": 7,
+      "total_clone_uniques": 2,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/ai-video-lab",
       "daily": [
@@ -256823,14 +257538,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "credit-card-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 10,
-      "total_clone_uniques": 5,
+      "total_clones": 9,
+      "total_clone_uniques": 4,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/credit-card-compass",
       "daily": [
@@ -258073,14 +258793,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "furusato-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 11,
-      "total_clone_uniques": 6,
+      "total_clones": 10,
+      "total_clone_uniques": 5,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/furusato-compass",
       "daily": [
@@ -259321,6 +260046,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -260579,8 +261309,8 @@
     "prompt-archive-oiacoes": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 13,
-      "total_clone_uniques": 10,
+      "total_clones": 12,
+      "total_clone_uniques": 9,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/prompt-archive-oiacoes",
       "daily": [
@@ -261828,14 +262558,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "sim-compass": {
       "total_views": 1,
       "total_uniques": 1,
-      "total_clones": 12,
-      "total_clone_uniques": 7,
+      "total_clones": 11,
+      "total_clone_uniques": 6,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/sim-compass",
       "daily": [
@@ -263078,14 +263813,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "water-server-hikaku": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 8,
-      "total_clone_uniques": 3,
+      "total_clones": 9,
+      "total_clone_uniques": 4,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/water-server-hikaku",
       "daily": [
@@ -264326,6 +265066,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -266814,8 +267559,8 @@
     "anauma-finder": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 6,
-      "total_clone_uniques": 6,
+      "total_clones": 7,
+      "total_clone_uniques": 7,
       "is_github_pages": false,
       "homepage": "https://musclelove-777.github.io/anauma-finder",
       "daily": [
@@ -268046,6 +268791,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -269283,14 +270033,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "electric-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 3,
-      "total_clone_uniques": 3,
+      "total_clones": 2,
+      "total_clone_uniques": 2,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/electric-compass",
       "daily": [
@@ -270516,6 +271271,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -271758,6 +272518,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -272998,6 +273763,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -274231,6 +275001,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -275473,14 +276248,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "mahjong-dojo-navi": {
       "total_views": 7,
       "total_uniques": 6,
-      "total_clones": 8,
-      "total_clone_uniques": 5,
+      "total_clones": 6,
+      "total_clone_uniques": 3,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/mahjong-dojo-navi",
       "daily": [
@@ -276713,14 +277493,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "matching-compass": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 5,
-      "total_clone_uniques": 5,
+      "total_clones": 4,
+      "total_clone_uniques": 4,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/matching-compass",
       "daily": [
@@ -277951,6 +278736,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -279193,6 +279983,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -280433,6 +281228,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -281666,6 +282466,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -282908,6 +283713,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -284141,6 +284951,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -287863,6 +288678,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -290339,8 +291159,8 @@
     "idle-aru": {
       "total_views": 2,
       "total_uniques": 2,
-      "total_clones": 5,
-      "total_clone_uniques": 5,
+      "total_clones": 4,
+      "total_clone_uniques": 4,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-aru",
       "daily": [
@@ -291561,6 +292381,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -292793,6 +293618,11 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
@@ -294023,14 +294853,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "idle-yarakashi": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 6,
-      "total_clone_uniques": 6,
+      "total_clones": 5,
+      "total_clone_uniques": 5,
       "is_github_pages": true,
       "homepage": "https://musclelove-777.github.io/idle-yarakashi",
       "daily": [
@@ -295251,6 +296086,11 @@
         },
         {
           "date": "2026-12-15",
+          "views": 0,
+          "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
           "views": 0,
           "uniques": 0
         }
@@ -296483,14 +297323,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "ig-video-host": {
       "total_views": 0,
       "total_uniques": 0,
-      "total_clones": 3,
-      "total_clone_uniques": 3,
+      "total_clones": 4,
+      "total_clone_uniques": 4,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -297408,14 +298253,19 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     },
     "instagram-auto-uploader": {
       "total_views": 22,
       "total_uniques": 15,
-      "total_clones": 104,
-      "total_clone_uniques": 48,
+      "total_clones": 103,
+      "total_clone_uniques": 47,
       "is_github_pages": false,
       "homepage": "",
       "daily": [
@@ -298323,18 +299173,23 @@
           "date": "2026-12-15",
           "views": 0,
           "uniques": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0,
+          "uniques": 0
         }
       ]
     }
   },
   "summary": {
     "total_repos_tracked": 227,
-    "total_views_all": 1108,
-    "total_uniques_all": 531,
+    "total_views_all": 1109,
+    "total_uniques_all": 532,
     "top_repos": [
       {
         "name": "oppai-paradise",
-        "views": 260
+        "views": 261
       },
       {
         "name": "perplexity-ai-guide",
